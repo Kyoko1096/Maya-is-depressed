@@ -1,0 +1,5 @@
+# Pagina 5
+
+**19 oktober, zaterdag**
+
+Verrassend genoeg werd ik om 8 uur wakker, nou ja... alsof ik wakker werd. Oma maakte me wakker om naar de winkel te gaan. Natuurlijk, wie anders? Verdomme, en toen ik onderweg was, struikelde ik en sloeg ik mijn hoofd hard. Nou, daarvoor moest ik mezelf trakteren en kocht ik een Snickers. Toen ik terugkwam, waren Coco en Mymy al op. Ze vroegen me om te gaan wandelen, ik weigerde natuurlijk. Meestal bestaan onze gezamenlijke wandelingen eruit dat Coco en Mymy de hele weg kletsen terwijl ik gewoon stil ben en niet eens naar ze luister. Toen ze weg waren, besloot ik mijn oude dagboek te zoeken. Oma erover vragen was riskant, dus ik ging gewoon naar de slaapkamer en zocht alles weer door. Het lag bovenop de kast. Ik herinnerde me dat ik het daar toen wilde verstoppen, want als iemand thuis het zou vinden (en Coco houdt van opruimen in mijn kamer), dan was ik de klos. Dus ik liet het hier, gelukkig kunnen oma en opa de kast nooit bereiken 🤣. Wat het dagboek zelf betreft, nou, niets bijzonders.
